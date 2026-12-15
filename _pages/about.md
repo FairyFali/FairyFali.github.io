@@ -442,8 +442,10 @@ details.fw-fold summary { cursor: pointer; font-weight: 600; margin: .8rem 0 .4r
 <ul class="fw-small">
   <li><strong>Web Chair</strong> · KDD 2027</li>
   <li><strong>Guest Editor</strong> · ACM Transactions on Intelligent Systems and Technology (TIST)</li>
-  <li><strong>Program Committee</strong> · ICMR 2026, IEEE BigData 2026, ACM MM 2026</li>
-  <li><strong>Reviewer</strong> · ICLR, ICML, NeurIPS, KDD, ACL, EMNLP, WWW, CIKM, IJCAI, SDM, RecSys, ACM MM, IEEE BigData; ACM TIST, ACM Computing Surveys</li>
+  <li><strong>Program Committee</strong> · AAAI 2027, IJCAI 2027, ICMR 2026 (Regular Papers), IEEE Big Data 2026</li>
+  <li><strong>Conference Reviewer</strong> · ICLR (2026, 2027), ICML (2026, 2027), NeurIPS 2026 (Evaluations and Datasets), ACL Rolling Review (Feb., May, July, Oct. 2025 and Jan., May, Oct. 2026), IJCNLP–AACL 2025, KDD 2026 (Best Reviewer, Research Track), KDD 2027 (Research and Applied Data Science), The Web Conference 2027 (Long Papers), PAKDD 2026, IEEE ICME 2025, ACM Multimedia 2026</li>
+  <li><strong>External Reviewer</strong> · CIKM (2023, 2024), RecSys 2024, PAKDD 2024, SIAM SDM 2025</li>
+  <li><strong>Journal Reviewer</strong> · ACM TIST, ACM Computing Surveys</li>
   <li><strong>Volunteer</strong> · NeurIPS 2025</li>
 </ul>
 
