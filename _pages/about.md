@@ -155,6 +155,7 @@ details.fw-fold summary { cursor: pointer; font-weight: 600; margin: .8rem 0 .4r
 <h2 id="news">News</h2>
 
 <table class="fw-news">
+  <tr><td>12/2026</td><td>TTS-Route, my internship work at Microsoft on building query-adaptive test-time scaling graphs on the fly, is accepted to <strong>ICLR 2027</strong>.</td></tr>
   <tr><td>09/2026</td><td><a href="#pub-agentre">AgentRE</a>, which generalizes test-time compute-optimal scaling as an optimizable graph, is accepted to <strong>NeurIPS 2026</strong>.</td></tr>
   <tr><td>05/2026</td><td>Started as an <strong>Applied Scientist Intern</strong> at Microsoft, Redmond.</td></tr>
   <tr><td>02/2026</td><td><a href="#pub-graph4llm">Graphs for LLMs</a>, our survey on graph-assisted large language models, is accepted to <strong>ACL 2026</strong> (Findings). [<a href="https://github.com/FairyFali/Graph4LLM-Survey">GitHub</a>]</td></tr>
