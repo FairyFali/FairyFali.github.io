@@ -362,7 +362,7 @@ details.fw-fold summary { cursor: pointer; font-weight: 600; margin: .8rem 0 .4r
   <div class="fw-row-body">
     <div class="fw-row-head"><strong>Microsoft</strong><span class="fw-row-date">05/2026 – 08/2026</span></div>
     <p>Applied Scientist Intern · Redmond, WA · Mentors: Dr. Zhenwei Dai, Joy Zeng, and Dr. Qi He</p>
-    <p class="fw-muted">Query-level compute-optimal budget allocation for efficient LLM test-time scaling.</p>
+    <p class="fw-muted">Query-level compute-optimal budget allocation for efficient LLM test-time scaling → TTS-Route (ICLR 2027).</p>
   </div>
 </div>
 
