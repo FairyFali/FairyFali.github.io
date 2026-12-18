@@ -131,6 +131,7 @@ details.fw-fold summary { cursor: pointer; font-weight: 600; margin: .8rem 0 .4r
     <a href="/files/CV_FALIWANG.pdf">CV</a>
     <a href="https://scholar.google.com/citations?user=myQcu6cAAAAJ&amp;hl=en">Google Scholar</a>
     <a href="https://github.com/FairyFali">GitHub</a>
+    <a href="https://www.linkedin.com/in/fali-wang-11a1b3194">LinkedIn</a>
     <!-- <a href="https://twitter.com/FairyWFL">Twitter / X</a> -->
     <a href="https://orcid.org/0009-0000-8321-6365">ORCID</a>
   </div>
